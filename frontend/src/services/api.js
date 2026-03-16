@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3001/api';
+const API_URL = 'https://your-backend-url.com/api';
 
 function getHeaders() {
   const token = localStorage.getItem('token');
